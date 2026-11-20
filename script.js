@@ -334,7 +334,7 @@
 
     projectArt.classList.add('has-project-video');
     projectArt.innerHTML = `
-      <video class="project-feature-video" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
+      <video class="project-feature-video" muted loop playsinline preload="metadata" poster="${assetPrefix}assets/nadie-serie-poster.jpg" aria-hidden="true" tabindex="-1">
         <source src="${assetPrefix}ntdqiasa_video_v5_web.mp4" type="video/mp4">
       </video>
       <div class="project-video-overlay" aria-hidden="true"></div>
