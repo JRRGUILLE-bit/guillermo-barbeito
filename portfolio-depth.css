@@ -70,6 +70,29 @@
   isolation: isolate;
 }
 
+.project-card-visual img {
+  position: absolute;
+  z-index: -3;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .82;
+  filter: saturate(.78) contrast(1.06);
+}
+
+.card-footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-footer a:hover,
+.card-footer a:focus-visible {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
 .project-card-visual::before,
 .project-card-visual::after {
   content: "";
