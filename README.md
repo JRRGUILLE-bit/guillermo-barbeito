@@ -2,7 +2,7 @@
 
 Portfolio profesional bilingüe de Guillermo Barbeito, productor audiovisual, guionista y creativo digital en Montevideo, Uruguay.
 
-Su perfil combina desarrollo narrativo y producción con una formación previa en Ingeniería en Informática. Esa experiencia técnica se traduce en herramientas, automatización y procesos concretos para que los proyectos avancen desde la idea hasta la entrega.
+Su perfil combina desarrollo narrativo y producción con experiencia profesional en tecnología. Esa experiencia técnica se traduce en herramientas, automatización y procesos concretos para que los proyectos avancen desde la idea hasta la entrega.
 
 [Portfolio en español](https://jrrguille-bit.github.io/guillermo-barbeito/) · [English portfolio](https://jrrguille-bit.github.io/guillermo-barbeito/en/) · [CV](https://jrrguille-bit.github.io/guillermo-barbeito/Guillermo-Barbeito-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/guillermo-barbeito-040632340/) · [Email](mailto:gbarbeitor@yahoo.com?subject=Oportunidad%20audiovisual%20-%20Guillermo%20Barbeito)
 
@@ -10,7 +10,7 @@ Su perfil combina desarrollo narrativo y producción con una formación previa e
 
 - Productor audiovisual, guionista y desarrollador creativo.
 - Estudiante de cuarto año de Comunicación Audiovisual en la Universidad Católica del Uruguay.
-- Ingeniero en Informática con experiencia en producto, soporte y operaciones.
+- Profesional de tecnología con experiencia en producto, soporte y operaciones.
 - Experiencia de trabajo remoto y comunicación profesional en español e inglés.
 - Disponible para oportunidades, proyectos y colaboraciones.
 
